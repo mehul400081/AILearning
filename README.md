@@ -16,3 +16,8 @@ A Research Agent that analyzes the retrieved content and generates an initial re
 A Verification Agent that cross-checks the response against the original document to detect hallucinations and flag unsupported claims
 
 A Self-Correction Mechanism that re-runs the research step if any contradictions or unsupported statements are found
+
+
+## All Exercises
+
+https://github.com/kevinha98/IBM-RAG-and-Agentic-AI-Professional-Certificate.git
